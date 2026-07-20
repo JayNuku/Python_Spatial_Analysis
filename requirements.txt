@@ -1,0 +1,13 @@
+pandas
+matplotlib
+seaborn
+streamlit
+geopandas
+mapclassify
+leafmap
+ipywidgets
+folium
+rasterio
+whitebox
+pyogrio
+Pillow

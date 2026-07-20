@@ -1,0 +1,6 @@
+Greater Accra: 280
+Ashanti Region: 270
+North East Region: 320
+Volta Region: 340
+Central Region: 250
+Northen Region: 390

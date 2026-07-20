@@ -1,0 +1,10 @@
+metric,value
+stream_segments,182.0
+stream_total_length_km,547.2321550503174
+zone_count,69.0
+zone_total_area_km2,86.96285108667027
+top_zone_stream_density_km_per_km2,1.9804142324731173
+top_buffer_coverage_pct,77.56700828988389
+dem_elevation_min,-4.871121406555176
+dem_elevation_max,151.53189086914062
+dem_slope_mean_deg,0.10669268667697906

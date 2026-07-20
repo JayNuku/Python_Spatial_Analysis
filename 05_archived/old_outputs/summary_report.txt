@@ -1,0 +1,45 @@
+Student Mental Health Burnout Project
+======================================
+
+1. Dataset Overview
+- Rows: 150,000
+- Columns: 20
+- Missing values: 0
+
+2. Burnout Distribution
+burnout_level
+High      49766
+Low       50265
+Medium    49969
+
+3. Average Numeric Values By Burnout Level
+               daily_study_hours  daily_sleep_hours  screen_time_hours  anxiety_score  depression_score  academic_pressure_score  financial_stress_score  social_support_score  physical_activity_hours  attendance_percentage  cgpa
+burnout_level                                                                                                                                                                                                                       
+High                        5.51               6.49               6.49           5.49              5.50                     5.53                    5.50                  5.51                      1.0                  74.99   7.0
+Low                         5.51               6.50               6.52           5.50              5.49                     5.50                    5.49                  5.52                      1.0                  75.07   7.0
+Medium                      5.51               6.50               6.50           5.49              5.50                     5.50                    5.49                  5.52                      1.0                  74.97   7.0
+
+4. Correlation With Burnout Code (Low=1, Medium=2, High=3)
+academic_pressure_score    0.004
+daily_sleep_hours         -0.003
+screen_time_hours         -0.003
+attendance_percentage     -0.002
+anxiety_score             -0.002
+financial_stress_score     0.001
+depression_score           0.001
+social_support_score      -0.001
+cgpa                      -0.001
+physical_activity_hours   -0.000
+daily_study_hours          0.000
+
+5. Learning Notes
+- The dataset is clean, so there was almost no data-wrangling needed.
+- Burnout classes are nearly perfectly balanced, which is unusual in real life.
+- Most numeric averages are nearly identical across burnout groups.
+- That suggests this dataset may be synthetic or randomly generated.
+- This is still useful: good analytics also means checking whether the data supports the story you expect.
+
+6. Suggested Next Steps
+- Practice filtering the data by gender, course, or year.
+- Try creating your own questions before making charts.
+- Build a simple dashboard later with Streamlit once you are comfortable with pandas.

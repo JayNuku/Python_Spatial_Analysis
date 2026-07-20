@@ -1,0 +1,5 @@
+Savanna: 234
+Kumasi: 245
+Ho: 159
+Cape Coast:120
+Ahafo: 250

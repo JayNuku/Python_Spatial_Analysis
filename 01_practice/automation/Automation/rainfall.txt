@@ -1,0 +1,3 @@
+Accra: 120
+Tamale: 340
+Kumasi: 210

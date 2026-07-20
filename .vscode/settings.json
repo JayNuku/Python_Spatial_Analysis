@@ -1,0 +1,8 @@
+{
+  "python.defaultInterpreterPath": "/Users/jonathannuku/Documents/Jonathan Work Tree/🧠 Learning & Coding/💻 Python Projects/Python_Spatial_Analysis/.venv/bin/python",
+  "python.terminal.activateEnvironment": true,
+  "python.analysis.extraPaths": [
+    "/Users/jonathannuku/Documents/Jonathan Work Tree/🧠 Learning & Coding/💻 Python Projects/Python_Spatial_Analysis"
+  ],
+  "jupyter.kernels.excludePythonEnvironments": []
+}

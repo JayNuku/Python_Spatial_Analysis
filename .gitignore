@@ -1,0 +1,39 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.venv/
+.venv*/
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Cache / local runtime
+.cache/
+.matplotlib_cache/
+*.log
+
+# Large project outputs and geospatial assets
+# Keep source notebooks/scripts tracked; ignore generated outputs and bulky data
+/data_output/
+/data_output_volta/
+03_data_library/
+02_projects/**/Output/
+02_projects/**/QGIS_Project/
+02_projects/**/Data/
+*.qgz
+*.tif
+*.tif.aux.xml
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.prj
+*.cpg
+*.kml
+*.kmz

@@ -1,0 +1,3 @@
+kumasi: 124
+Accra: 231
+Cape Coast: 135

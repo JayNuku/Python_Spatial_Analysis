@@ -1,0 +1,10 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"class": 1, "note": "EXAMPLE ONLY - replace with your own points"},
+      "geometry": {"type": "Point", "coordinates": [-0.0408, 5.6397]}
+    }
+  ]
+}

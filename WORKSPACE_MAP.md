@@ -21,6 +21,7 @@ Portfolio or larger project folders.
 - `Accra_Hydrological_Risk_Baseline/`
 - `Flood_Project/`
 - `Ghana_World_Projects/`
+- `Sakumono_Ramsar_Encroachment/`: remote sensing course project (wetland encroachment, Earth Engine)
 - `Tlhe_Beach_Project/`
 
 ## 03_data_library

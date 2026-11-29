@@ -1,0 +1,6 @@
+# Extra packages for this project (on top of the workspace requirements.txt)
+earthengine-api
+geemap
+pandas
+matplotlib
+jupyter

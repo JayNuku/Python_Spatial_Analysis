@@ -80,11 +80,20 @@ def _mask_and_scale_landsat(image):
     return image.addBands(optical, None, True).updateMask(mask)
 
 
+def dry_season_filter():
+    """Keep only November-March images (built lazily, after ee.Initialize)."""
+    return ee.Filter.Or(
+        ee.Filter.calendarRange(11, 12, "month"),
+        ee.Filter.calendarRange(1, 3, "month"),
+    )
+
+
 def _landsat_collection(collection_id, bands, aoi, start, end):
     return (
         ee.ImageCollection(collection_id)
         .filterBounds(aoi)
         .filterDate(start, end)
+        .filter(dry_season_filter())  # keep only Nov-Mar, even across several years
         .filter(ee.Filter.lt("CLOUD_COVER", 60))
         .map(_mask_and_scale_landsat)
         .select(bands, COMMON_BANDS)

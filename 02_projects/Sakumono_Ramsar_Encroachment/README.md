@@ -9,7 +9,7 @@ designated in 1992.
 - **Data:** Landsat 5/7/8/9 (1986+, 30 m), Sentinel-2 (10 m), Sentinel-1 radar
 - **Tools:** Google Earth Engine via Python (`earthengine-api`, `geemap`)
 
-See [`docs/proposal.md`](docs/proposal.md) for the full project proposal.
+See [`docs/proposal.md`](docs/proposal.md) for the full project proposal and [`docs/project_workflow.md`](docs/project_workflow.md) for the step-by-step procedures.
 
 ## Folder layout
 

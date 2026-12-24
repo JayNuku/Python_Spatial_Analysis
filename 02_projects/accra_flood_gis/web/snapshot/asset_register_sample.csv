@@ -1,0 +1,43 @@
+AssetNo,Description,Class,Condition,ReplacementCost_GHS,Department,Longitude,Latitude
+OV-00595,Legon Hills International School,education,poor,5510000,Education Directorate,-0.18045,5.57918
+OV-00721,Nona Graceland School,education,fair,4920000,Education Directorate,-0.24981,5.6004
+OV-00954,TEMA Technical Institute,education,poor,2640000,Education Directorate,-0.00647,5.67051
+OV-00035,ACE School of Languages,education,good,5390000,Education Directorate,-0.20115,5.5587
+OV-00055,African Institute for Mathematical Sciences Ghana,education,poor,5140000,Education Directorate,-0.12548,5.63549
+OV-00975,The New Haven Montessori School,education,good,5030000,Education Directorate,-0.2,5.55
+OV-00627,Lycée Bilingue Saint Pierre Claver d'Accra - LCA,education,good,2650000,Education Directorate,-0.245,5.57627
+OV-00420,Glo Rainbow Community School,education,fair,2540000,Education Directorate,-0.17971,5.64752
+OV-00114,Association International School - AIS,education,poor,3340000,Education Directorate,-0.18792,5.59944
+OV-01093,Madina Divisional Police Headquarters,emergency,good,2410000,Public Safety,-0.16884,5.67761
+OV-01071,Airport Police Station,emergency,fair,3990000,Public Safety,-0.1767,5.60834
+OV-01073,Ashaiman District Police Station,emergency,fair,3340000,Public Safety,-0.03164,5.68732
+OV-01092,La Police Station,emergency,poor,3960000,Public Safety,-0.15274,5.56137
+OV-01088,Kotobabi Police Station,emergency,fair,1490000,Public Safety,-0.20403,5.59149
+OV-01099,Old Fadama Police Station,emergency,poor,2760000,Public Safety,-0.22305,5.55232
+OV-01105,Tesano Police Station,emergency,good,940000,Public Safety,-0.22555,5.60509
+OV-01080,East Legon Police Station,emergency,fair,2450000,Public Safety,-0.15238,5.63166
+OV-01103,Tema Community Two Police Station,emergency,good,2290000,Public Safety,-0.01296,5.63164
+OV-01531,MedTech Medical Center,health,poor,12660000,Health Directorate,-0.18233,5.56049
+OV-01349,Ar-Rahman Ghana Muslim Clinic,health,poor,11000000,Health Directorate,-0.2394,5.52707
+OV-01423,Genesis Homeopathic Clinic,health,good,7160000,Health Directorate,-0.00709,5.6534
+OV-01555,New Cross Medical Centre,health,fair,3770000,Health Directorate,-0.24395,5.57185
+OV-01425,German Ozone Medical Center,health,good,13570000,Health Directorate,-0.2,5.55
+OV-01415,Finney Hospital and Fertility Centre,health,good,6490000,Health Directorate,-0.35588,5.5501
+OV-01673,Yeboah Hospital,health,poor,3650000,Health Directorate,-0.15226,5.63223
+OV-01357,Buck Hospital Specialist & Fertility Center,health,fair,15550000,Health Directorate,-0.27043,5.56409
+OV-01609,Saint Thomas Eye Hospital Ghana,health,fair,7450000,Health Directorate,-0.24819,5.56201
+OV-01695,Substation,power,good,25320000,Works,0.02492,5.69478
+OV-01689,Substation,power,good,24580000,Works,-0.22158,5.58175
+OV-01701,Substation,power,fair,19930000,Works,0.04636,5.68111
+OV-01684,Station G,power,good,7650000,Works,-0.27297,5.57458
+OV-01699,Substation,power,poor,17720000,Works,0.00072,5.69471
+OV-01676,"ECG Power Station ""H"" Achimota Bulk Supply Point",power,poor,25120000,Works,-0.20453,5.60647
+OV-01696,Substation,power,fair,13690000,Works,0.01989,5.8282
+OV-01691,Substation,power,fair,6930000,Works,-0.09675,5.88788
+OV-01693,Substation,power,fair,14280000,Works,-0.04681,5.69918
+AR-1001,Sample pumping station,water,fair,4200000,Works,-0.2145,5.5812
+AR-1002,Sample storm drain depot,water,poor,1800000,Works,-0.2331,5.5648
+AR-1003,Swapped coordinates example,health,good,2500000,Health Directorate,5.6037,-0.187
+AR-1004,Missing coordinates example,education,good,900000,Education Directorate,,
+AR-1005,Unknown condition example,education,excellent,750000,Education Directorate,-0.201,5.62
+AR-1001,Repeated ID example,water,good,100000,Works,-0.21,5.58

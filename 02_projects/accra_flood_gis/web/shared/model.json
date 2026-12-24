@@ -1,0 +1,35 @@
+{
+  "factors": [
+    {"id": "hand", "label": "Height above drainage", "unit": "m", "min": 1, "max": 15, "step": 0.5},
+    {"id": "stream_dist", "label": "Distance to a stream", "unit": "m", "min": 100, "max": 3000, "step": 50},
+    {"id": "elevation", "label": "Ground elevation", "unit": "m", "min": 2, "max": 60, "step": 1},
+    {"id": "slope", "label": "Slope", "unit": "°", "min": 0.5, "max": 15, "step": 0.5}
+  ],
+  "classes": [
+    {"id": "low", "label": "Low", "from": 0},
+    {"id": "moderate", "label": "Moderate", "from": 40},
+    {"id": "high", "label": "High", "from": 60},
+    {"id": "very_high", "label": "Very high", "from": 75}
+  ],
+  "exposed_from": 60,
+  "scenarios": [
+    {
+      "id": "drainage", "name": "Drainage-led", "method": "weighted",
+      "about": "Height above the nearest drain counts most. Picks out low ground beside channels anywhere in the region.",
+      "threshold": {"hand": 3, "stream_dist": 1000, "elevation": 10, "slope": 5},
+      "weight": {"hand": 40, "stream_dist": 25, "elevation": 20, "slope": 15}
+    },
+    {
+      "id": "equal", "name": "Equal weights", "method": "weighted",
+      "about": "All four factors count the same. Useful as a neutral comparison.",
+      "threshold": {"hand": 3, "stream_dist": 1000, "elevation": 10, "slope": 5},
+      "weight": {"hand": 25, "stream_dist": 25, "elevation": 25, "slope": 25}
+    },
+    {
+      "id": "notebook", "name": "Notebook rule", "method": "all",
+      "about": "The rule from the Accra notebook: elevation up to 10 m, slope up to 5° and within 1,000 m of a stream, all at once.",
+      "threshold": {"hand": 3, "stream_dist": 1000, "elevation": 10, "slope": 5},
+      "weight": {"hand": 0, "stream_dist": 100, "elevation": 100, "slope": 100}
+    }
+  ]
+}

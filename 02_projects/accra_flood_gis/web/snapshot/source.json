@@ -1,0 +1,74 @@
+[
+ {
+  "layer": "districts",
+  "description": "29 district assemblies of Greater Accra",
+  "origin": "geoBoundaries GHA ADM2 (Ghana Statistical Service, 2019)",
+  "licence": "CC BY 4.0",
+  "resolution": "simplified to about 40 m",
+  "built_on": "2026-12-24"
+ },
+ {
+  "layer": "grid",
+  "description": "Analysis cells with terrain, population and road length",
+  "origin": "Copernicus DEM GLO-30, Meta High Resolution Settlement Layer, Overture Maps roads",
+  "licence": "Copernicus DEM licence, CC BY 4.0, ODbL",
+  "resolution": "240 m cells from 30 m pixels",
+  "built_on": "2026-12-24"
+ },
+ {
+  "layer": "streams",
+  "description": "Drainage lines modelled from elevation (5,000-cell threshold)",
+  "origin": "Derived from Copernicus DEM GLO-30",
+  "licence": "Copernicus DEM licence",
+  "resolution": "30 m",
+  "built_on": "2026-12-24"
+ },
+ {
+  "layer": "waterways",
+  "description": "Mapped rivers, streams, canals and drains",
+  "origin": "Overture Maps (OpenStreetMap)",
+  "licence": "ODbL",
+  "resolution": "as mapped",
+  "built_on": "2026-12-24"
+ },
+ {
+  "layer": "water",
+  "description": "Lakes, lagoons, reservoirs, wide rivers and salt pans",
+  "origin": "Overture Maps (OpenStreetMap)",
+  "licence": "ODbL",
+  "resolution": "over 3 ha",
+  "built_on": "2026-12-24"
+ },
+ {
+  "layer": "roads",
+  "description": "Motorway, trunk, primary and secondary roads",
+  "origin": "Overture Maps (OpenStreetMap)",
+  "licence": "ODbL",
+  "resolution": "as mapped",
+  "built_on": "2026-12-24"
+ },
+ {
+  "layer": "places",
+  "description": "Towns, suburbs and villages",
+  "origin": "Overture Maps",
+  "licence": "ODbL",
+  "resolution": "points",
+  "built_on": "2026-12-24"
+ },
+ {
+  "layer": "surroundings",
+  "description": "Region outlines, for map context",
+  "origin": "geoBoundaries GHA ADM1",
+  "licence": "CC BY 4.0",
+  "resolution": "simplified to about 150 m",
+  "built_on": "2026-12-24"
+ },
+ {
+  "layer": "assets",
+  "description": "Health, education, emergency, fuel, power and transport sites",
+  "origin": "Overture Maps places and infrastructure",
+  "licence": "CDLA Permissive 2.0, ODbL",
+  "resolution": "points",
+  "built_on": "2026-12-24"
+ }
+]

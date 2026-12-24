@@ -19,6 +19,7 @@ Small learning files, exercises, notebooks, and beginner scripts.
 Portfolio or larger project folders.
 
 - `Accra_Hydrological_Risk_Baseline/`
+- `accra_flood_gis/`: interactive flood-risk dashboard (see its README)
 - `Flood_Project/`
 - `Ghana_World_Projects/`
 - `Tlhe_Beach_Project/`

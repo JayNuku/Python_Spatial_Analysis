@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Accra flood GIS</title>
+<meta name="claude:search" content="An interactive GIS dashboard for flood risk in Greater Accra, Ghana. Explore a map of 29 districts, set the flood level on a yellow staff gauge, tune a risk model, run spatial SQL, import an asset register and follow hands-on training exercises. Web map, spatial database console and risk register in one tool.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23ffcf0d' d='M3 0h10v16H3z'/%3E%3Cpath d='M3 1h6v2H3zM3 5h4v2H3zM3 9h6v2H3zM3 13h4v2H3z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="vendor/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Accra flood GIS</h1>
+  <nav aria-label="Views">
+    <a href="#map">Map</a><a href="#risk">Risk</a><a href="#database">Database</a><a href="#systems">Systems</a><a href="#guide">Guide</a>
+  </nav>
+  <p id="mode"></p>
+</header>
+<p id="loading" role="status">Loading the map layers…</p>
+
+<main id="workspace">
+  <section id="controls" aria-label="Map controls"></section>
+  <section id="stage" aria-label="Map">
+    <div id="leaflet"></div>
+    <div id="gauge">
+      <label for="water">Water above drains</label>
+      <input id="water" type="range" min="0" max="10" step="0.5" value="0" aria-orientation="vertical">
+      <div class="staff" aria-hidden="true"><div class="wet"></div><b></b></div>
+      <output id="water-out" for="water"></output>
+    </div>
+    <div id="key"></div>
+    <div id="hint" role="status" hidden></div>
+  </section>
+  <section id="answers" aria-label="Results"></section>
+</main>
+<main id="page" hidden></main>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+
+<script src="vendor/leaflet.js"></script>
+<script src="risk.js"></script>
+<script src="backend.js"></script>
+<script src="map.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

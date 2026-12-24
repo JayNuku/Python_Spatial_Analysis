@@ -1,0 +1,60 @@
+{
+  "queries": [
+    {
+      "name": "Schools within 200 m of a mapped drain or river",
+      "sql": "SELECT a.asset_id, a.name, d.name AS district,\n       round(min(ST_Distance_m(a.geom, w.geom))) AS metres, a.geom\nFROM assets a\nJOIN waterways w ON ST_Distance_m(a.geom, w.geom) < 200\nLEFT JOIN districts d USING (district_id)\nWHERE a.category = 'education' AND d.name = 'Ablekuma West'\nGROUP BY a.asset_id\nORDER BY metres"
+    },
+    {
+      "name": "People living under 5 m elevation, by district",
+      "sql": "SELECT d.name, round(sum(g.population)) AS people,\n       round(100.0 * sum(g.population) / d.population, 1) AS pct_of_district\nFROM grid g JOIN districts d USING (district_id)\nWHERE g.elevation < 5\nGROUP BY d.district_id\nORDER BY people DESC"
+    },
+    {
+      "name": "Health sites per 100,000 people",
+      "sql": "SELECT d.name, count(a.asset_id) AS sites, d.population,\n       round(100000.0 * count(a.asset_id) / d.population, 1) AS per_100k\nFROM districts d\nLEFT JOIN assets a ON a.district_id = d.district_id AND a.category = 'health'\nGROUP BY d.district_id\nORDER BY per_100k"
+    },
+    {
+      "name": "Main road length by class",
+      "sql": "SELECT class, count(*) AS features, round(sum(ST_Length_km(geom)), 1) AS km\nFROM roads\nGROUP BY class\nORDER BY km DESC"
+    },
+    {
+      "name": "Densest districts",
+      "sql": "SELECT name, population, area_km2, round(population / area_km2) AS people_per_km2, geom\nFROM districts\nORDER BY people_per_km2 DESC\nLIMIT 10"
+    },
+    {
+      "name": "Latest asset changes",
+      "sql": "SELECT changed_at, asset_id, action, before_json, after_json\nFROM asset_history\nORDER BY id DESC\nLIMIT 50"
+    }
+  ],
+  "checks": [
+    {
+      "name": "Assets without a location",
+      "why": "They cannot be mapped or scored.",
+      "sql": "SELECT asset_id, name FROM assets WHERE geom IS NULL"
+    },
+    {
+      "name": "Assets whose district does not match their location",
+      "why": "District totals would be wrong.",
+      "sql": "SELECT a.asset_id, a.name, d.name AS recorded_district, a.geom FROM assets a JOIN districts d USING (district_id) WHERE NOT ST_Within(a.geom, d.geom) AND ST_Distance_m(a.geom, d.geom) > 50"
+    },
+    {
+      "name": "Same name and category within 1 km",
+      "why": "Likely the same site listed twice.",
+      "sql": "WITH k AS MATERIALIZED (\n  SELECT asset_id, name, lower(name) || '|' || category AS key, geom\n  FROM assets WHERE name NOT IN ('Substation', 'Bus station'))\nSELECT a.asset_id, b.asset_id AS other_id, a.name,\n       round(ST_Distance_m(a.geom, b.geom)) AS metres_apart, a.geom\nFROM k a JOIN k b ON a.key = b.key AND a.asset_id < b.asset_id\nWHERE ST_Distance_m(a.geom, b.geom) < 1000"
+    },
+    {
+      "name": "Assets with no condition or value",
+      "why": "Open data has neither. An asset register import fills them.",
+      "sql": "SELECT asset_id, name, category, geom FROM assets WHERE condition IS NULL OR value_ghs IS NULL"
+    },
+    {
+      "name": "Invalid district shapes",
+      "why": "Overlay results would be unreliable.",
+      "sql": "SELECT district_id, name FROM districts WHERE NOT ST_IsValid(geom)"
+    },
+    {
+      "name": "Grid cells with missing terrain values",
+      "why": "They would score as zero.",
+      "sql": "SELECT fid, district_id FROM grid WHERE elevation IS NULL OR slope IS NULL OR hand IS NULL OR stream_dist IS NULL"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "categories": ["health", "education", "emergency", "fuel", "power", "transport", "water", "other"],
+  "conditions": ["good", "fair", "poor"]
+}
